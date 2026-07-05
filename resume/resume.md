@@ -1,8 +1,8 @@
 # JEFF (JIANHUI) ZHOU
 
-**Data & AI Leader — Director Candidate | Enterprise Data, Analytics, Generative AI & Intelligent Automation**
+**Enterprise Data, Analytics & AI Transformation Leader — Director Candidate | Generative AI & Intelligent Automation**
 
-Toronto, Ontario, Canada • [LinkedIn](https://www.linkedin.com/in/jeff-j-zhou-945202b5) • Email: jianhui.zhou@dhl.com • Phone: (647)-202-4790
+Toronto, Ontario, Canada • [LinkedIn](https://www.linkedin.com/in/jeff-j-zhou-945202b5) • Email: jianhuidashai@gmail.com • Phone: (647)-202-4790
 
 ---
 
@@ -19,13 +19,13 @@ Toronto, Ontario, Canada • [LinkedIn](https://www.linkedin.com/in/jeff-j-zhou-
 
 ## EXECUTIVE SUMMARY
 
-Data, Analytics, and AI leader with 10+ years driving enterprise transformation through data strategy, Generative AI, and intelligent automation. Built a centralized enterprise Data & AI function from the ground up and secured board approval for a $10M multi-year roadmap. Combines executive-level strategy and stakeholder influence with **hands-on technical depth** — personally prototypes and ships production-grade AI solutions (GenAI, AI agents, RAG, Document AI) using modern AI-assisted development. Proven people leader who builds and coaches multidisciplinary teams and scales organizational data literacy. Known for translating frontline pain points into measurable, scalable business outcomes.
+Enterprise Data, Analytics & AI Transformation Leader with 10+ years turning frontline operational insight into board-approved strategy and organizational capability. Built a centralized enterprise Data & AI function from the ground up and secured board approval for a $10M multi-year roadmap. Translates fluently across every layer of the organization — frontline teams, business leaders, executives, and technical specialists — with enough **hands-on technical depth** to direct and personally shape production Generative AI delivery (GenAI, AI agents, RAG, Document AI) and retain credibility with the engineers who build it. Proven people leader who builds and coaches multidisciplinary teams and scales organizational data literacy. Known for converting frontline pain points into measurable, enterprise-scale business outcomes.
 
 ---
 
 ## CORE COMPETENCIES
 
-`Data & AI Strategy` • `Generative AI & LLM Applications` • `AI Agents & RAG Architectures` • `Machine Learning` • `Intelligent Automation` • `Data Governance & Management` • `Enterprise Transformation` • `Roadmap & Business Case Development` • `Executive & Board Stakeholder Management` • `Product & Solution Delivery` • `Cloud (Azure)` • `Python` • `Team Building & Talent Development` • `Data Literacy & Enablement` • `Change Management`
+`Data & AI Strategy` • `Generative AI & LLM Applications` • `AI Agents & RAG Architectures` • `Machine Learning` • `Intelligent Automation` • `Data Governance & Management` • `Enterprise Transformation` • `Roadmap & Business Case Development` • `Executive & Board Stakeholder Management` • `Product & Solution Delivery` • `Cloud (Azure)` • `Team Building & Talent Development` • `Data Literacy & Enablement` • `Change Management`
 
 ---
 
@@ -40,7 +40,7 @@ Lead DHL Express Canada's centralized Data, Analytics, Automation, and AI functi
 * Secured executive and board approval for a **$10M multi-year data, automation, and AI roadmap** aligned to strategic business objectives.
 * Established and scaled a **centralized enterprise Data & AI capability** from the ground up, supporting multiple business functions across Canada.
 * Built and lead a **multidisciplinary team** spanning software development, data engineering, data science, automation, and AI solution delivery — sourced and coached largely from internal talent.
-* Architect and, hands-on, help build production AI systems using **Generative AI, AI agents, RAG, OCR/Document AI, and workflow automation** with human-in-the-loop controls.
+* Lead architecture and delivery of production AI systems — **Generative AI, AI agents, RAG, OCR/Document AI, and workflow automation** with human-in-the-loop controls — staying hands-on to guide design decisions and unblock the engineering team.
 * Present transformation strategy, business cases, roadmap progress, and delivery risk to **executive and board-level stakeholders**.
 * Drive enterprise **data literacy and digital enablement** programs to accelerate self-service adoption and value realization.
 
@@ -75,7 +75,7 @@ Launched a new support function for analytics, reporting, process improvement, a
 
 ### AI-Powered Customs Automation Platform (CEDP) — *in production since Sep 2025*
 
-Leading development of the Customs Entry Data Pipeline, an AI-enabled operations platform built on Generative AI, AI agents, RAG, OCR/Document AI, workflow automation, and human-in-the-loop controls.
+High-value customs shipments required manual review at a scale that limited throughput and strained frontline teams. Leading design and delivery of the Customs Entry Data Pipeline (CEDP) — an AI-enabled operations platform — from strategy through production rollout, built on Generative AI, AI agents, RAG, OCR/Document AI, workflow automation, and human-in-the-loop controls.
 
 **Tracked production impact:**
 
@@ -87,7 +87,7 @@ Leading development of the Customs Entry Data Pipeline, an AI-enabled operations
 
 ### Customer Service Workflow Transformation (CCPc3)
 
-Designed and delivered an internal work-management platform for brokerage customer service, re-engineering the shipment-lifecycle workflow.
+Brokerage customer service faced rising case aging and inbound-contact volume, with a shipment-lifecycle workflow that could not scale. Led design and delivery of an internal work-management platform, re-engineering the end-to-end workflow and aligning frontline teams to the new process.
 
 **Business-owner-validated impact:**
 
@@ -97,11 +97,11 @@ Designed and delivered an internal work-management platform for brokerage custom
 
 ### Enterprise Data, Automation & AI Roadmap
 
-Developed and secured board approval for a **$10M multi-year** transformation roadmap spanning data modernization, AI adoption, intelligent automation, and operational efficiency — aligning technology investment with executive priorities.
+Business leaders needed a credible, multi-year path to scale data, automation, and AI investment against strategic priorities. Developed the strategy and business case, and led executive and board engagement to secure approval for a **$10M multi-year** transformation roadmap spanning data modernization, AI adoption, intelligent automation, and operational efficiency.
 
 ### AI Knowledge & Decision Assistant (CS Knowledge Assistant) — *in development, targeting Jul–Aug 2026 phased go-live*
 
-Initiating and leading design/build of a Teams-integrated GenAI knowledge and decision assistant to reduce frontline Customer Service reliance on 7 subject-matter specialists supporting 100+ agents — grounded in approved SOPs and live operational systems, with source citations and human-in-the-loop review.
+Frontline Customer Service agents (100+) depended heavily on just 7 subject-matter specialists to answer operational questions — a bottleneck limiting response time and consistency. Initiating and leading design and build of a Teams-integrated GenAI knowledge and decision assistant, grounded in approved SOPs and live operational systems, with source citations and human-in-the-loop review.
 
 * Targeting **≥70%** query deflection, **<10-sec** response time, and **≥95%** answer accuracy in UAT; Phase 1 (100% knowledge base indexed) targeted **Jul 2026**, Phase 2 (5 operational system integrations) targeted **Aug 2026**
 * Scoped and resourced entirely within existing Data Analytics Team capacity — no incremental budget; projected **~$13K/yr** licensing cost avoidance by replacing an existing paid knowledge tool
