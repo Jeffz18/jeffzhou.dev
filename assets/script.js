@@ -46,17 +46,6 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  /* ---- Metric values: render final numbers immediately (no count-up motion) ---- */
-  var counts = Array.prototype.slice.call(document.querySelectorAll(".count"));
-  counts.forEach(function (el) {
-    var target = parseFloat(el.getAttribute("data-target"));
-    if (isNaN(target)) return;
-    var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
-    var prefix = el.getAttribute("data-prefix") || "";
-    var suffix = el.getAttribute("data-suffix") || "";
-    el.textContent = prefix + target.toFixed(decimals) + suffix;
-  });
-
   /* ---- Reveal on scroll (subtle fade-in only) ---- */
   var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
 
