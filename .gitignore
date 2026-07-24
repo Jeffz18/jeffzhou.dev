@@ -18,3 +18,8 @@ node_modules/
 # omits email/phone and relies on LinkedIn as the contact channel.
 resume/*_internal.md
 resume/*_internal.html
+
+# Local-only planning/strategy docs and reference material — not part of
+# the published site, kept out of the public repo intentionally.
+/docs/
+/reference/
