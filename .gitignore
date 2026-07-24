@@ -12,3 +12,9 @@ desktop.ini
 
 # Dependencies (none required, but ignore if ever added)
 node_modules/
+
+# Internal-only résumé copies (contain personal contact info) — never
+# publish these; the public résumé (resume.md / resume_jianhui_zhou.html)
+# omits email/phone and relies on LinkedIn as the contact channel.
+resume/*_internal.md
+resume/*_internal.html
