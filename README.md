@@ -1,12 +1,12 @@
-# Jeff (Jianhui) Zhou — Director-Level Credibility Site
+# Jeff (Jianhui) Zhou — Personal Branding Site
 
-A personal-branding / credibility webpage for **Jeff (Jianhui) Zhou**, Data & AI leader (Director candidate). Designed to be linked from his résumé so recruiters can quickly understand his scope, impact, and leadership.
+A personal-branding website for **Jeff (Jianhui) Zhou**, Enterprise Data, Analytics & AI Transformation Leader. Showcases scope, impact, and leadership, and links to a public résumé.
 
 ## Project structure
 
 ```
 .
-├─ index.html          # the credibility site (entry point)
+├─ index.html          # the personal branding site (entry point)
 ├─ assets/
 │  ├─ styles.css        # design system + all section styling
 │  ├─ script.js         # vanilla JS interactions
@@ -38,11 +38,11 @@ Then visit <http://localhost:8000>. (Opening `index.html` directly via `file://`
 ## Deploy (GitHub Pages)
 
 1. Push this repository to GitHub.
-2. **Settings → Pages → Build and deployment**: Source = **Deploy from a branch**, Branch = `main`, Folder = **`/ (root)`**.
+2. **Settings → Pages → Build and deployment**: Source = **Deploy from a branch**, Branch = `master`, Folder = **`/ (root)`**.
 3. Your site will be published at `https://<username>.github.io/<repo>/`.
 
 The **"View Résumé"** link points to `./resume/resume_jianhui_zhou.html`, which is published alongside the site.
 
 ## Content & accuracy
 
-All content is adapted from `resume/resume.md`. Metrics and claims are factual and cross-checked against the résumé — no fabricated testimonials or numbers.
+All content is adapted from `resume/resume.md`. Metrics and claims are factual and cross-checked against the résumé — no fabricated testimonials or numbers. The public résumé omits personal contact details (email/phone); LinkedIn is the sole contact channel.
