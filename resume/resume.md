@@ -2,7 +2,7 @@
 
 **Enterprise Data, Analytics & AI Transformation Leader — building organizational capabilities that turn business challenges into enterprise-scale value through data, intelligent automation, and artificial intelligence**
 
-Toronto, Ontario, Canada • [LinkedIn](https://www.linkedin.com/in/jeff-j-zhou-945202b5) • Email: jianhuidashai@gmail.com • Phone: (647)-202-4790
+Toronto, Ontario, Canada • [LinkedIn](https://www.linkedin.com/in/jeff-j-zhou-945202b5)
 
 ---
 
@@ -27,7 +27,7 @@ Enterprise Data, Analytics & AI Transformation Leader with 10+ years turning fro
 
 * Board-approved, **multi-year enterprise Data, Automation & AI roadmap** — team targeting **double-digit ROI** enterprise-wide upon full delivery
 * Automated **~69%** of workload volume in production, with **21%+** processed **fully zero-touch**
-* **Multiplied operational capacity several-fold** within months of go-live
+* **~6x growth** in FTE-avoidance capacity within months of go-live
 * Cut case aging by **60%** and inbound contacts by **85%** on a re-engineered service workflow
 * **10+ years**, promoted through **5 roles** from frontline operations to enterprise Data & AI leadership
 
@@ -87,12 +87,12 @@ Enterprise Data, Analytics & AI Transformation Leader with 10+ years turning fro
 **Transformation Delivered**
 
 * Production AI-enabled customs operations platform (live since Sep 2025) — GenAI, AI agents, RAG, and OCR/Document AI with human-in-the-loop controls.
-* Teams-integrated GenAI knowledge and decision assistant (targeting phased go-live in 2026), grounded in approved SOPs with source citations.
+* Teams-integrated GenAI knowledge and decision assistant (targeting phased go-live in 2026), grounded in approved SOPs with source citations, targeting **≥70%** query deflection.
 
 **Business Impact**
 
 * Automated **~69%** of high-value workload volume in production, with **21%+** processed fully zero-touch.
-* Multiplied operational capacity several-fold within months of go-live, with a roadmap to extend zero-touch coverage further.
+* Grew FTE-avoidance capacity **~6x** within months of go-live; accelerated customs release by **~36%** on fully automated shipments, with a roadmap to extend zero-touch coverage further.
 * Established a repeatable foundation for enterprise AI adoption beyond the initial use case.
 
 ### Organizational Capability
